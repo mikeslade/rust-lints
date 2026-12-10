@@ -70,7 +70,8 @@ mod sqlx_runtime_query;
 // nightly-2026-08-26 dropped that re-export; `rustc_lint` is already an extern
 // crate here, so this needs no new dependency. As of nightly-2026-10-22 the
 // expansion closes the `Lint` literal with a bare `..`, hence the
-// `default_field_values` feature above.
+// `default_field_values` feature above. By nightly-2026-12-09 the matcher
+// requires a comma after the description string.
 rustc_lint::declare_lint! {
     /// ### What it does
     ///
@@ -85,7 +86,7 @@ rustc_lint::declare_lint! {
     /// and review.
     pub RUST_LINTS_POLICY_CHECKS,
     Warn,
-    "enforces shared Rust architecture policy checks"
+    "enforces shared Rust architecture policy checks",
 }
 
 /// The pass. Its one piece of state belongs to the build-time manifest-dir pass, which
