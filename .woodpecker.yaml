@@ -1,0 +1,15 @@
+# Woodpecker CI on the fleet (https://ci.tzvault.com): runs on the htz agents
+# through the host's nix-daemon, so builds substitute from attic and push back.
+# The step takes no build slot: the nix-daemon does its builds, substituting,
+# offloading to the build mesh or building locally (dotfiles#5080).
+when:
+  - event: [push, pull_request, manual]
+    branch: main
+  - event: pull_request
+labels:
+  nix: "true"
+steps:
+  - name: flake-check
+    image: bash
+    commands:
+      - THROTTLE_SLOT=none THROTTLE_ACTOR=ci $THROTTLED_BUILD nix flake check -L
