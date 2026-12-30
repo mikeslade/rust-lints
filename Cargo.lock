@@ -76,9 +76,9 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "dylint_internal"
-version = "6.7.0"
+version = "6.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b396482079121667e8c597fdc1b12a05f43a192f2f4763d74decbf239902d667"
+checksum = "76fd2a921339035befb400e7047e99b56d74372a1aee7a9a59773bde5c3fa817"
 dependencies = [
  "anyhow",
  "cargo_metadata",
@@ -96,9 +96,9 @@ dependencies = [
 
 [[package]]
 name = "dylint_linting"
-version = "6.7.0"
+version = "6.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5923fe61b4fcef5be0d0b27311e959c822623be556cbce3c8c939d6380b5bc54"
+checksum = "1d1ce0c54006317d31ffe3f206d76ed13cef54a8f5cd592aed61987187a65a38"
 dependencies = [
  "cargo_metadata",
  "dylint_internal",
@@ -150,14 +150,13 @@ dependencies = [
 
 [[package]]
 name = "git2"
-version = "0.21.0"
+version = "0.22.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ddddbf932745a6be37109b6112d3ee09696106f848449069d3a57bba937ab82e"
+checksum = "c497be5cd0f0d090cea6eb2dfc4a241900a884379509ab78d7cca2a30f5b8150"
 dependencies = [
  "bitflags",
  "libc",
  "libgit2-sys",
- "log",
 ]
 
 [[package]]
@@ -200,9 +199,9 @@ checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "libgit2-sys"
-version = "0.18.9+1.9.8"
+version = "0.19.0+2.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a4315c5691563638d32059b225706b6c84ebff27805b2cdab83887371c4e5db3"
+checksum = "0124c60fca92c1c21f68e342143c8f40e8731af94856c6bfde41ef0ee2de0750"
 dependencies = [
  "cc",
  "libc",
